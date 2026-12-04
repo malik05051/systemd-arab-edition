@@ -30,3 +30,7 @@ Then:
 sudo pacman -Syu systemd-arab-edition systemd-libs-arab-edition \
                  systemd-sysvcompat-arab-edition systemd-resolvconf-arab-edition
 ```
+
+## Building and publishing the packages
+
+See [docs/PACMAN_REPOSITORY.md](docs/PACMAN_REPOSITORY.md).
